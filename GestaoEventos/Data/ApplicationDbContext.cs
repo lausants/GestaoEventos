@@ -11,6 +11,7 @@ public class ApplicationDbContext : IdentityDbContext
     // declarar model que acabou de criar
     public DbSet<Categoria> Categorias { get; set; }
     public DbSet<Local> Locais { get; set; }
+    public DbSet<Evento> Eventos { get; set; }
 
 }
 
